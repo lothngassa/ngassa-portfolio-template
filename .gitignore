@@ -1,0 +1,12 @@
+# le site assemblé : il se refabrique avec  python site/construire.py
+site/sortie/
+
+# vos fichiers d'origine (photos non floutées, documents complets) : ils restent sur votre ordinateur
+originaux/*
+!originaux/LISEZMOI.md
+
+# outils
+node_modules/
+__pycache__/
+.wrangler/
+.env*

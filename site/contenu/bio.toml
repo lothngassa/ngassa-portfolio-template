@@ -1,0 +1,156 @@
+# La biographie : la page que lisent les moteurs de recherche et les assistants d'IA pour répondre à
+# « Qui est Prénom Nom ? ». Adresse : /bio/.
+# Écrivez-la à la troisième personne, et faites en sorte que chaque phrase se comprenne seule :
+# une IA en cite souvent une sans le reste. N'écrivez que des faits que vous pouvez prouver.
+
+# ---------------------------------------------------------------- Identité (ne s'affiche pas)
+# Ces lignes nourrissent les données lues par les moteurs (schema.org) et le fichier llms.txt.
+[identite]
+prenom = "Prénom"
+deuxieme_prenom = "Deuxième-Prénom"   # supprimez la ligne si vous n'en avez pas
+nom_de_famille = "Nom"
+# toutes les façons dont votre nom s'écrit : les moteurs comprennent ainsi qu'il s'agit de la même personne
+autres_noms = ["Prénom Deuxième-Prénom Nom", "P. Nom"]
+metier = "Métier à remplacer"
+ville = "Ville à remplacer"
+pays = "FR"                            # le code du pays en deux lettres : FR, BE, CM, CA...
+langues = ["fr", "en"]                 # les codes des langues que vous parlez
+portrait = "images/portrait.jpg"       # carré, 800 x 800 pixels
+carte = "images/carte-de-partage.jpg"  # l'image affichée quand on partage un lien, 1200 x 630 pixels
+carte_alt = "Prénom Nom, métier à remplacer"
+mise_en_ligne = "2026-01-01"           # le jour où le site a été mis en ligne, année-mois-jour
+sujets = [
+  "Sujet 1, à remplacer",
+  "Sujet 2, à remplacer",
+  "Sujet 3, à remplacer",
+]
+
+# Vos écoles. en_cours = true pour celle où vous étudiez encore. diplome : seulement s'il est obtenu.
+[[identite.ecole]]
+nom = "École à remplacer"
+sigles = ["Sigle"]
+ville = "Ville à remplacer"
+pays = "FR"
+diplome = "Diplôme à remplacer"
+
+[[identite.ecole]]
+nom = "Deuxième école à remplacer"
+ville = "Ville à remplacer"
+pays = "FR"
+en_cours = true
+
+# Votre entreprise ou votre structure. Supprimez ce bloc si vous n'en avez pas.
+# fondee = true si vous en êtes le fondateur ou la fondatrice.
+[identite.organisation]
+nom = "Entreprise à remplacer"
+url = "https://votre-entreprise.exemple"
+fondee = true
+
+# ---------------------------------------------------------------- La page
+[page]
+sur_titre = "Biographie"
+titre = "Qui est Prénom Nom ?"
+titre_onglet = "Qui est Prénom Nom ? Biographie officielle"
+description = "Prénom Nom, à remplacer : qui vous êtes, ce que vous faites et où, en une ou deux phrases."
+resume = [
+  "**Prénom Nom**, à remplacer : votre métier et votre ville, en une phrase.",
+  "À remplacer : votre formation et ce que vous avez construit, en une ou deux phrases.",
+]
+portrait_alt = "Prénom Nom, à remplacer : décrivez la photo."
+portrait_legende = "Prénom Nom, à remplacer : où et quand la photo a été prise."
+en_bref = "En bref"
+fin = "Cette page est la biographie officielle de Prénom Nom, tenue à jour par ses soins."
+maj = "Dernière mise à jour"
+
+# Le tableau « En bref » : une ligne par fait.
+[[page.fait]]
+nom = "Nom"
+valeur = "Prénom Nom"
+
+[[page.fait]]
+nom = "Nom complet"
+valeur = "Prénom Deuxième-Prénom Nom"
+
+[[page.fait]]
+nom = "Métier"
+valeur = "Métier à remplacer"
+
+[[page.fait]]
+nom = "Basé à"
+valeur = "Ville à remplacer, Pays"
+
+[[page.fait]]
+nom = "Formation"
+valeur = "À remplacer : vos diplômes et vos écoles."
+
+[[page.fait]]
+nom = "Langues"
+valeur = "À remplacer : vos langues."
+
+[[page.fait]]
+nom = "Site officiel"
+valeur = "votre-domaine.exemple"
+
+# Les questions, dans l'ordre de la page. Une partie = une question (titre) et sa réponse.
+# textes : des paragraphes. liste : des puces. competences = true reprend le tableau de la page CV.
+# profils = true affiche vos liens. lien et vers ajoutent un lien sous la réponse :
+# vers est un chemin du site ("cv/", "projets/projet-un/", "#diplomes") ou une clé de [site] ("linkedin", "github").
+[[page.partie]]
+titre = "Que fait Prénom Nom ?"
+textes = [
+  "Prénom Nom, à remplacer : ce que vous faites, en deux phrases.",
+  "À remplacer : comment vous travaillez, sur un exemple concret.",
+]
+
+[[page.partie]]
+titre = "Quelle est la formation de Prénom Nom ?"
+textes = [
+  "Prénom Nom, à remplacer : votre première école, les dates, le diplôme.",
+  "À remplacer : votre formation actuelle ou la plus récente.",
+]
+lien = "Voir les diplômes et certificats"
+vers = "#diplomes"
+
+[[page.partie]]
+titre = "Quels projets Prénom Nom a-t-il réalisés ?"
+liste = [
+  "**Projet 1, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.",
+  "**Projet 2, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.",
+  "**Projet 3, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.",
+]
+lien = "Lire une étude de cas"
+vers = "projets/projet-un/"
+
+[[page.partie]]
+titre = "Quelles sont ses compétences ?"
+textes = [
+  "Prénom Nom, à remplacer : vos outils principaux, en une phrase.",
+]
+competences = true
+
+[[page.partie]]
+titre = "Que recherche Prénom Nom ?"
+textes = [
+  "Prénom Nom, à remplacer : ce que vous cherchez, avec les dates.",
+]
+lien = "Lire le CV en 60 secondes"
+vers = "cv/"
+
+[[page.partie]]
+titre = "Et en dehors du travail ?"
+textes = [
+  "Prénom Nom, à remplacer : vos loisirs, en une phrase.",
+]
+
+[[page.partie]]
+titre = "Comment s'écrit son nom ?"
+textes = [
+  "À remplacer : votre nom d'usage, votre nom complet, et les autres façons dont on l'écrit. Tous ces noms désignent la même personne.",
+]
+
+[[page.partie]]
+titre = "Où trouver Prénom Nom en ligne ?"
+textes = [
+  "Le site officiel de Prénom Nom est votre-domaine.exemple. Ses autres adresses officielles sont les suivantes.",
+]
+profils = true

@@ -1,0 +1,7 @@
+# Les mots qui ne doivent jamais apparaître sur votre site : le nom d'un projet confidentiel, d'un client
+# qui n'a pas donné son accord, un numéro de téléphone... Un mot ou une expression par ligne.
+# Le contrôle refuse la publication si l'un d'eux se trouve dans une page ou dans un nom de fichier.
+# Les lignes qui commencent par # sont ignorées. La liste peut rester vide.
+#
+# Si ces mots sont eux-mêmes confidentiels, ne versez pas ce fichier dans un dépôt public :
+# ajoutez  controle/mots_interdits.txt  à votre .gitignore.

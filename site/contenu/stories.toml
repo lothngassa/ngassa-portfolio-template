@@ -1,0 +1,152 @@
+# Les stories : les bulles en haut de la page d'accueil. Une story = un nom et des pages.
+# Une page : image (un fichier de site/medias/), ligne (la phrase du bas), date (facultatif).
+# Pour un film : video = "nom" (un fichier de site/videos/, sans .mp4) et duree en secondes ; image sert d'affiche.
+# lien = {nom = "...", url = "..."} ajoute un bouton en bas de la page.
+
+[[story]]
+nom = "Projet"
+
+[[story.page]]
+image = "film-affiche"
+video = "film-exemple"
+duree = 8.0
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+lien = {nom = "Lien à remplacer", url = "https://votre-projet.exemple"}
+
+[[story.page]]
+image = "projet-03"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "story-01"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "ecran-07"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "projet-01"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "projet-04"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+lien = {nom = "Lien à remplacer", url = "https://votre-projet.exemple"}
+
+[[story]]
+nom = "Diplôme"
+
+[[story.page]]
+image = "parcours-photo"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "album-01"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "album-02"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "album-03"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "album-04"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story]]
+nom = "Produit"
+
+[[story.page]]
+image = "ecran-01"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "ecran-04"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "ecran-05"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "ecran-03"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story]]
+nom = "Maquettes"
+
+[[story.page]]
+image = "maquette-01"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "maquette-02"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story]]
+nom = "Design"
+
+[[story.page]]
+image = "serie7-01"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "serie7-02"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "serie4-01"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "serie2-04"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "serie3-02"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "serie5-02"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story]]
+nom = "Loisirs"
+
+[[story.page]]
+image = "loisir-01"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "loisir-02"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "loisir-03"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."
+
+[[story.page]]
+image = "loisir-04"
+date = "Date à remplacer"
+ligne = "À remplacer : la phrase affichée sous cette image."

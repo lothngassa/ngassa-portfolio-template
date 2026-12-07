@@ -1,0 +1,13 @@
+{
+  "name": "ngassa-portfolio-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Outils facultatifs du Modèle Ngassa Portfolio : carte de partage et image d'un film. Le site lui-même n'a besoin que de Python.",
+  "license": "MIT",
+  "scripts": {
+    "identite": "node site/outils/images_d_identite.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.0.0"
+  }
+}

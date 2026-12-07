@@ -1,0 +1,827 @@
+# Le dictionnaire français -> anglais du site. Le français est la source : il est écrit dans les fichiers .toml.
+# Un bloc = une ligne « fr: » puis une ligne « en: », et une ligne vide entre deux blocs.
+# Le texte après « fr: » doit être EXACTEMENT celui du fichier .toml (mêmes mots, même ponctuation).
+# Un texte sans traduction reste en français sur la version anglaise.
+# Les noms propres, adresses et noms de fichiers ne se traduisent pas.
+
+# ---------------------------------------------------------------- L'interface (boutons, menus). À garder.
+
+fr: En attente
+en: Pending
+
+fr: Agrandir
+en: Enlarge
+
+fr: Changer de thème
+en: Toggle theme
+
+fr: Accueil
+en: Home
+
+fr: Langue
+en: Language
+
+fr: accueil
+en: home
+
+fr: Retour au portfolio
+en: Back to portfolio
+
+fr: Navigation principale
+en: Main navigation
+
+fr: Me contacter
+en: Contact me
+
+fr: Ouvrir le menu
+en: Open menu
+
+fr: Sommaire
+en: Contents
+
+fr: CV en 60 secondes
+en: CV in 60 seconds
+
+fr: Travaux
+en: Work
+
+fr: Parcours
+en: Education
+
+fr: Biographie
+en: Biography
+
+fr: Contact
+en: Contact
+
+fr: Ouvrir le sommaire
+en: Open the contents
+
+fr: Section suivante
+en: Next section
+
+fr: Aperçu local
+en: Local preview
+
+fr: Aller au contenu
+en: Skip to content
+
+fr: Voir mes projets
+en: See my projects
+
+fr: Défiler
+en: Scroll
+
+fr: En chiffres
+en: In figures
+
+fr: En quelques mots
+en: In a few words
+
+fr: Lire la biographie complète
+en: Read the full biography
+
+fr: Lire l'étude de cas
+en: Read the case study
+
+fr: Disponible sur Google Play
+en: Get it on Google Play
+
+fr: visuels
+en: pieces
+
+fr: 1 visuel
+en: 1 piece
+
+fr: Les informations personnelles des attestations sont floutées.
+en: Personal details on the certificates are blurred.
+
+fr: Télécharger le PDF
+en: Download the PDF
+
+fr: Lire la version courte, en 60 secondes
+en: Read the short version, in 60 seconds
+
+fr: M'écrire
+en: Email me
+
+fr: CV en français (PDF)
+en: CV in French (PDF)
+
+fr: CV en anglais (PDF)
+en: CV in English (PDF)
+
+fr: Voir les diplômes et certificats
+en: See the degrees and certificates
+
+fr: Version recruteur
+en: For recruiters
+
+fr: Trois preuves
+en: Three facts
+
+fr: Formation
+en: Education
+
+fr: Compétences
+en: Skills
+
+fr: Langues
+en: Languages
+
+fr: Voir le portfolio
+en: See the portfolio
+
+fr: Le problème
+en: The problem
+
+fr: Mon rôle
+en: My role
+
+fr: En images
+en: In pictures
+
+fr: Les choix
+en: The choices
+
+fr: Le résultat
+en: The result
+
+fr: Les liens
+en: Links
+
+fr: Étude de cas
+en: Case study
+
+fr: Projets
+en: Projects
+
+fr: Design UI/UX
+en: UI/UX design
+
+fr: Design graphique
+en: Graphic design
+
+fr: Diplômes
+en: Degrees
+
+fr: Album
+en: Album
+
+fr: Profil
+en: Profile
+
+fr: IA et data
+en: AI and data
+
+fr: Diplômes et certifications
+en: Degrees and certifications
+
+fr: Documents
+en: Documents
+
+fr: Loisirs
+en: Hobbies
+
+# ---------------------------------------------------------------- Les contenus du modèle. À remplacer par les vôtres.
+
+fr: Prénom Nom, métier à remplacer, spécialité à remplacer
+en: Prénom Nom, job to replace, specialty to replace
+
+fr: À remplacer : une ou deux phrases qui vous présentent. C'est le texte que Google affiche sous votre nom.
+en: To replace: one or two sentences that introduce you. This is the text Google shows under your name.
+
+fr: Ville à remplacer, Pays
+en: City to replace, Country
+
+fr: À remplacer : votre disponibilité
+en: To replace: your availability
+
+fr: Votre métier
+en: Your job
+
+fr: Votre spécialité
+en: Your specialty
+
+fr: Votre rôle
+en: Your role
+
+fr: À remplacer : une phrase qui dit ce que vous construisez.
+en: To replace: one sentence that says what you build.
+
+fr: À remplacer : deux phrases sur votre parcours. Entourez **les mots importants** de deux étoiles pour les mettre en valeur.
+en: To replace: two sentences about your background. Wrap **the important words** in two asterisks to highlight them.
+
+fr: Fait marquant 1, à remplacer
+en: Key fact 1, to replace
+
+fr: Fait marquant 2, à remplacer
+en: Key fact 2, to replace
+
+fr: Fait marquant 3, à remplacer
+en: Key fact 3, to replace
+
+fr: À remplacer : décrivez cette image pour les personnes qui ne la voient pas.
+en: To replace: describe this image for people who cannot see it.
+
+fr: à remplacer : ce que mesure ce chiffre
+en: to replace: what this number measures
+
+fr: À remplacer : votre manifeste. Trois ou quatre phrases courtes qui disent ce que vous faites et pourquoi. Elles s'allument mot à mot quand la page défile.
+en: To replace: your manifesto. Three or four short sentences that say what you do and why. They light up word by word as the page scrolls.
+
+fr: À remplacer : le titre de votre profil.
+en: To replace: the title of your profile.
+
+fr: À remplacer : paragraphe 1 de votre histoire. Deux phrases, à la première personne.
+en: To replace: paragraph 1 of your story. Two sentences, in the first person.
+
+fr: À remplacer : paragraphe 2 de votre histoire. Deux phrases, à la première personne.
+en: To replace: paragraph 2 of your story. Two sentences, in the first person.
+
+fr: À remplacer : paragraphe 3 de votre histoire. Deux phrases, à la première personne.
+en: To replace: paragraph 3 of your story. Two sentences, in the first person.
+
+fr: À remplacer : la phrase qui relie vos dimensions.
+en: To replace: the sentence that ties your dimensions together.
+
+fr: Voir le produit
+en: See the product
+
+fr: Dimension 1, à remplacer
+en: Dimension 1, to replace
+
+fr: À remplacer : ce que vous faites dans cette dimension, en une phrase.
+en: To replace: what you do in this dimension, in one sentence.
+
+fr: Preuve 1, à remplacer : un fait vérifiable
+en: Proof 1, to replace: a verifiable fact
+
+fr: Preuve 2, à remplacer : un fait vérifiable
+en: Proof 2, to replace: a verifiable fact
+
+fr: Preuve 3, à remplacer : un fait vérifiable
+en: Proof 3, to replace: a verifiable fact
+
+fr: À remplacer : vos outils, séparés par des virgules
+en: To replace: your tools, separated by commas
+
+fr: Voir les projets
+en: See the projects
+
+fr: Dimension 2, à remplacer
+en: Dimension 2, to replace
+
+fr: Voir l'IA et la data
+en: See AI and data
+
+fr: Dimension 3, à remplacer
+en: Dimension 3, to replace
+
+fr: Mon produit
+en: My product
+
+fr: À remplacer : le nom de votre produit, et ce qu'il fait.
+en: To replace: the name of your product, and what it does.
+
+fr: À remplacer : deux phrases sur votre produit ou votre projet phare. Ce qu'il fait, pour qui, et **votre rôle**.
+en: To replace: two sentences about your product or flagship project. What it does, for whom, and **your role**.
+
+fr: À remplacer : où en est le produit.
+en: To replace: where the product stands.
+
+fr: À remplacer : une phrase qui invite à l'essayer.
+en: To replace: one sentence inviting people to try it.
+
+fr: Écran 1, à remplacer
+en: Screen 1, to replace
+
+fr: Écran 2, à remplacer
+en: Screen 2, to replace
+
+fr: Écran 3, à remplacer
+en: Screen 3, to replace
+
+fr: Écran 4, à remplacer
+en: Screen 4, to replace
+
+fr: Écran 5, à remplacer
+en: Screen 5, to replace
+
+fr: Écran 6, à remplacer
+en: Screen 6, to replace
+
+fr: 01 Dimension à remplacer
+en: 01 Dimension to replace
+
+fr: Temps fort 1, à remplacer
+en: Highlight 1, to replace
+
+fr: À remplacer : ce que ce temps fort montre de vous, en deux phrases.
+en: To replace: what this highlight shows about you, in two sentences.
+
+fr: 02 Dimension à remplacer
+en: 02 Dimension to replace
+
+fr: Temps fort 2, à remplacer
+en: Highlight 2, to replace
+
+fr: 03 Dimension à remplacer
+en: 03 Dimension to replace
+
+fr: Temps fort 3, à remplacer
+en: Highlight 3, to replace
+
+fr: À remplacer : le titre de cette section.
+en: To replace: the title of this section.
+
+fr: À remplacer : deux phrases qui présentent cette section.
+en: To replace: two sentences that introduce this section.
+
+fr: Savoir-faire 1, à remplacer
+en: Skill 1, to replace
+
+fr: À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui.
+en: To replace: what you can do, backed by a fact or a number.
+
+fr: Savoir-faire 2, à remplacer
+en: Skill 2, to replace
+
+fr: Savoir-faire 3, à remplacer
+en: Skill 3, to replace
+
+fr: Savoir-faire 4, à remplacer
+en: Skill 4, to replace
+
+fr: Savoir-faire 5, à remplacer
+en: Skill 5, to replace
+
+fr: Savoir-faire 6, à remplacer
+en: Skill 6, to replace
+
+fr: Zoom, à remplacer
+en: Focus, to replace
+
+fr: À remplacer : une réalisation que vous voulez détailler.
+en: To replace: a piece of work you want to explain in detail.
+
+fr: À remplacer : deux ou trois phrases qui expliquent ce que fait cette réalisation et comment.
+en: To replace: two or three sentences that explain what this piece of work does and how.
+
+fr: MESSAGE À REMPLACER
+en: MESSAGE TO REPLACE
+
+fr: 00 éléments, à remplacer
+en: 00 items, to replace
+
+fr: La suite du message, à remplacer
+en: The rest of the message, to replace
+
+fr: À remplacer : la légende de ce message d'exemple.
+en: To replace: the caption of this sample message.
+
+fr: Étape 1
+en: Step 1
+
+fr: valeur à remplacer
+en: value to replace
+
+fr: À remplacer : ce qui se passe à cette étape.
+en: To replace: what happens at this step.
+
+fr: Étape 2
+en: Step 2
+
+fr: Étape 3
+en: Step 3
+
+fr: Étape 4
+en: Step 4
+
+fr: Projet en vedette, à remplacer
+en: Featured project, to replace
+
+fr: Projet à remplacer
+en: Project to replace
+
+fr: À remplacer : le slogan du projet.
+en: To replace: the project's tagline.
+
+fr: À remplacer : trois phrases qui décrivent le projet. Ce qu'il fait, comment, et ce qui le rend différent.
+en: To replace: three sentences that describe the project. What it does, how, and what makes it different.
+
+fr: À remplacer : le cadre du projet et votre rôle.
+en: To replace: the context of the project and your role.
+
+fr: Ouvrir le projet
+en: Open the project
+
+fr: Deuxième bouton, à remplacer
+en: Second button, to replace
+
+fr: Le film du projet, à remplacer
+en: The project film, to replace
+
+fr: À remplacer : une mention ou une précision, si nécessaire.
+en: To replace: a note or a clarification, if needed.
+
+fr: à remplacer
+en: to replace
+
+fr: Projet 1, à remplacer
+en: Project 1, to replace
+
+fr: À remplacer : le problème, votre rôle et le résultat, en deux ou trois phrases.
+en: To replace: the problem, your role and the result, in two or three sentences.
+
+fr: Projet 2, à remplacer
+en: Project 2, to replace
+
+fr: Projet 3, à remplacer
+en: Project 3, to replace
+
+fr: Lien 1, à remplacer
+en: Link 1, to replace
+
+fr: Lien 2, à remplacer
+en: Link 2, to replace
+
+fr: Projet 4, à remplacer
+en: Project 4, to replace
+
+fr: exemple d'élément en attente : il s'affiche en aperçu, il ne part pas en ligne
+en: sample pending item: it shows in the preview, it does not go online
+
+fr: À remplacer : la légende de cette planche.
+en: To replace: the caption of this board.
+
+fr: À remplacer : le titre de ce bloc.
+en: To replace: the title of this block.
+
+fr: À remplacer : une ou deux phrases sur ce bloc.
+en: To replace: one or two sentences about this block.
+
+fr: Écran 7, à remplacer
+en: Screen 7, to replace
+
+fr: Variante 1
+en: Variant 1
+
+fr: Variante 2
+en: Variant 2
+
+fr: Variante 3
+en: Variant 3
+
+fr: Variante 4
+en: Variant 4
+
+fr: Variante 5
+en: Variant 5
+
+fr: Série 1, à remplacer
+en: Series 1, to replace
+
+fr: Genre à remplacer
+en: Type to replace
+
+fr: À remplacer : le client, la commande et ce que vous avez fait.
+en: To replace: the client, the brief and what you did.
+
+fr: Série 2, à remplacer
+en: Series 2, to replace
+
+fr: Série 3, à remplacer
+en: Series 3, to replace
+
+fr: Série 4, à remplacer
+en: Series 4, to replace
+
+fr: Série 5, à remplacer
+en: Series 5, to replace
+
+fr: Série 6, à remplacer
+en: Series 6, to replace
+
+fr: Série 7, à remplacer
+en: Series 7, to replace
+
+fr: Loisir 1
+en: Interest 1
+
+fr: À remplacer : ce que vous faites, en une phrase.
+en: To replace: what you do, in one sentence.
+
+fr: Loisir 2
+en: Interest 2
+
+fr: Loisir 3
+en: Interest 3
+
+fr: À remplacer : vos écoles, en quelques mots
+en: To replace: your schools, in a few words
+
+fr: À remplacer : la légende de la photo.
+en: To replace: the photo caption.
+
+fr: Année
+en: Year
+
+fr: Diplôme ou certification 1, à remplacer
+en: Degree or certification 1, to replace
+
+fr: À remplacer : l'école, la mention, le détail.
+en: To replace: the school, the honours, the details.
+
+fr: Diplôme ou certification 2, à remplacer
+en: Degree or certification 2, to replace
+
+fr: Diplôme ou certification 3, à remplacer
+en: Degree or certification 3, to replace
+
+fr: Diplôme ou certification 4, à remplacer
+en: Degree or certification 4, to replace
+
+fr: Diplôme ou certification 5, à remplacer
+en: Degree or certification 5, to replace
+
+fr: Diplôme ou certification 6, à remplacer
+en: Degree or certification 6, to replace
+
+fr: Diplôme ou certification 7, à remplacer
+en: Degree or certification 7, to replace
+
+fr: Document 1, à remplacer
+en: Document 1, to replace
+
+fr: Document 2, à remplacer
+en: Document 2, to replace
+
+fr: Document 3, à remplacer
+en: Document 3, to replace
+
+fr: Document 4, à remplacer
+en: Document 4, to replace
+
+fr: À remplacer : le titre de vos documents.
+en: To replace: the title of your documents.
+
+fr: À remplacer : une phrase sur ces documents.
+en: To replace: one sentence about these documents.
+
+fr: À remplacer : le titre de votre album.
+en: To replace: the title of your album.
+
+fr: À remplacer : une phrase sur ces photos.
+en: To replace: one sentence about these photos.
+
+fr: À remplacer : ce que vous cherchez.
+en: To replace: what you are looking for.
+
+fr: À remplacer : deux phrases pour donner envie de vous écrire.
+en: To replace: two sentences that make people want to write to you.
+
+fr: Prénom Nom, à remplacer : qui vous êtes, en une phrase.
+en: Prénom Nom, to replace: who you are, in one sentence.
+
+fr: À remplacer : ce que vous cherchez, avec les dates.
+en: To replace: what you are looking for, with the dates.
+
+fr: Preuve 1, à remplacer : un fait vérifiable, à la première personne.
+en: Proof 1, to replace: a verifiable fact, in the first person.
+
+fr: Preuve 2, à remplacer : un fait vérifiable, à la première personne.
+en: Proof 2, to replace: a verifiable fact, in the first person.
+
+fr: Preuve 3, à remplacer : un fait vérifiable, à la première personne.
+en: Proof 3, to replace: a verifiable fact, in the first person.
+
+fr: Formation 1, à remplacer : école, diplôme, dates.
+en: Education 1, to replace: school, degree, dates.
+
+fr: Formation 2, à remplacer : école, diplôme, dates.
+en: Education 2, to replace: school, degree, dates.
+
+fr: À remplacer : vos langues et votre niveau.
+en: To replace: your languages and your level.
+
+fr: Domaine 1
+en: Field 1
+
+fr: à remplacer : vos outils
+en: to replace: your tools
+
+fr: Domaine 2
+en: Field 2
+
+fr: Domaine 3
+en: Field 3
+
+fr: Domaine 4
+en: Field 4
+
+fr: Domaine 5
+en: Field 5
+
+fr: À remplacer : le projet en une phrase.
+en: To replace: the project in one sentence.
+
+fr: À remplacer : le problème que le projet résout.
+en: To replace: the problem the project solves.
+
+fr: À remplacer : ce que vous avez fait, précisément.
+en: To replace: what you did, precisely.
+
+fr: Choix 1, à remplacer : une décision technique et sa raison.
+en: Choice 1, to replace: a technical decision and the reason for it.
+
+fr: Choix 2, à remplacer : une décision technique et sa raison.
+en: Choice 2, to replace: a technical decision and the reason for it.
+
+fr: Choix 3, à remplacer : une décision technique et sa raison.
+en: Choice 3, to replace: a technical decision and the reason for it.
+
+fr: Choix 4, à remplacer : une décision technique et sa raison.
+en: Choice 4, to replace: a technical decision and the reason for it.
+
+fr: Choix 5, à remplacer : une décision technique et sa raison.
+en: Choice 5, to replace: a technical decision and the reason for it.
+
+fr: Résultat 1, à remplacer : un fait mesuré.
+en: Result 1, to replace: a measured fact.
+
+fr: Résultat 2, à remplacer : un fait mesuré.
+en: Result 2, to replace: a measured fact.
+
+fr: Résultat 3, à remplacer : un fait mesuré.
+en: Result 3, to replace: a measured fact.
+
+fr: Résultat 4, à remplacer : un fait mesuré.
+en: Result 4, to replace: a measured fact.
+
+fr: Projet
+en: Project
+
+fr: Date à remplacer
+en: Date to replace
+
+fr: À remplacer : la phrase affichée sous cette image.
+en: To replace: the sentence shown under this image.
+
+fr: Lien à remplacer
+en: Link to replace
+
+fr: Diplôme
+en: Degree
+
+fr: Produit
+en: Product
+
+fr: Maquettes
+en: Mockups
+
+fr: À remplacer : vos rôles en une ligne.
+en: To replace: your roles in one line.
+
+fr: Canal à remplacer
+en: Channel to replace
+
+# ---------------------------------------------------------------- La biographie (contenu/bio.toml). À remplacer.
+
+fr: Métier à remplacer
+en: Job to replace
+
+fr: Ville à remplacer
+en: City to replace
+
+fr: Prénom Nom, métier à remplacer
+en: Prénom Nom, job to replace
+
+fr: Sujet 1, à remplacer
+en: Topic 1, to replace
+
+fr: Sujet 2, à remplacer
+en: Topic 2, to replace
+
+fr: Sujet 3, à remplacer
+en: Topic 3, to replace
+
+fr: Qui est Prénom Nom ?
+en: Who is Prénom Nom?
+
+fr: Qui est Prénom Nom ? Biographie officielle
+en: Who is Prénom Nom? Official biography
+
+fr: Prénom Nom, à remplacer : qui vous êtes, ce que vous faites et où, en une ou deux phrases.
+en: Prénom Nom, to replace: who you are, what you do and where, in one or two sentences.
+
+fr: **Prénom Nom**, à remplacer : votre métier et votre ville, en une phrase.
+en: **Prénom Nom**, to replace: your job and your city, in one sentence.
+
+fr: À remplacer : votre formation et ce que vous avez construit, en une ou deux phrases.
+en: To replace: your education and what you have built, in one or two sentences.
+
+fr: Prénom Nom, à remplacer : décrivez la photo.
+en: Prénom Nom, to replace: describe the photo.
+
+fr: Prénom Nom, à remplacer : où et quand la photo a été prise.
+en: Prénom Nom, to replace: where and when the photo was taken.
+
+fr: En bref
+en: In brief
+
+fr: Cette page est la biographie officielle de Prénom Nom, tenue à jour par ses soins.
+en: This page is the official biography of Prénom Nom, kept up to date by the person it describes.
+
+fr: Dernière mise à jour
+en: Last updated
+
+fr: Nom
+en: Name
+
+fr: Nom complet
+en: Full name
+
+fr: Métier
+en: Occupation
+
+fr: Basé à
+en: Based in
+
+fr: À remplacer : vos diplômes et vos écoles.
+en: To replace: your degrees and your schools.
+
+fr: À remplacer : vos langues.
+en: To replace: your languages.
+
+fr: Site officiel
+en: Official website
+
+fr: Que fait Prénom Nom ?
+en: What does Prénom Nom do?
+
+fr: Prénom Nom, à remplacer : ce que vous faites, en deux phrases.
+en: Prénom Nom, to replace: what you do, in two sentences.
+
+fr: À remplacer : comment vous travaillez, sur un exemple concret.
+en: To replace: how you work, with a concrete example.
+
+fr: Quelle est la formation de Prénom Nom ?
+en: What is Prénom Nom's education?
+
+fr: Prénom Nom, à remplacer : votre première école, les dates, le diplôme.
+en: Prénom Nom, to replace: your first school, the dates, the degree.
+
+fr: À remplacer : votre formation actuelle ou la plus récente.
+en: To replace: your current or most recent studies.
+
+fr: Quels projets Prénom Nom a-t-il réalisés ?
+en: What projects has Prénom Nom built?
+
+fr: **Projet 1, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.
+en: **Project 1, to replace**: what it does, with which tools, and your role.
+
+fr: **Projet 2, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.
+en: **Project 2, to replace**: what it does, with which tools, and your role.
+
+fr: **Projet 3, à remplacer** : ce qu'il fait, avec quels outils, et votre rôle.
+en: **Project 3, to replace**: what it does, with which tools, and your role.
+
+fr: Lire une étude de cas
+en: Read a case study
+
+fr: Quelles sont ses compétences ?
+en: What are their skills?
+
+fr: Prénom Nom, à remplacer : vos outils principaux, en une phrase.
+en: Prénom Nom, to replace: your main tools, in one sentence.
+
+fr: Que recherche Prénom Nom ?
+en: What is Prénom Nom looking for?
+
+fr: Prénom Nom, à remplacer : ce que vous cherchez, avec les dates.
+en: Prénom Nom, to replace: what you are looking for, with the dates.
+
+fr: Lire le CV en 60 secondes
+en: Read the CV in 60 seconds
+
+fr: Et en dehors du travail ?
+en: And outside work?
+
+fr: Prénom Nom, à remplacer : vos loisirs, en une phrase.
+en: Prénom Nom, to replace: your interests, in one sentence.
+
+fr: Comment s'écrit son nom ?
+en: How is the name written?
+
+fr: À remplacer : votre nom d'usage, votre nom complet, et les autres façons dont on l'écrit. Tous ces noms désignent la même personne.
+en: To replace: the name you go by, your full name, and the other ways it is written. All these names refer to the same person.
+
+fr: Où trouver Prénom Nom en ligne ?
+en: Where to find Prénom Nom online?
+
+fr: Le site officiel de Prénom Nom est votre-domaine.exemple. Ses autres adresses officielles sont les suivantes.
+en: The official website of Prénom Nom is votre-domaine.exemple. The other official addresses are listed below.
+
+fr: Diplôme à remplacer
+en: Degree to replace

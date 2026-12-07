@@ -1,0 +1,97 @@
+# Les études de cas : une page par projet, à l'adresse /projets/<id>/.
+# Les parties vides ne s'affichent pas. url et ouvrir ajoutent un bouton « Ouvrir » en haut de la page.
+
+[[projet]]
+id = "projet-un"
+nom = "Projet 1, à remplacer"
+section = "entreprise"
+phrase = "À remplacer : le projet en une phrase."
+probleme = ["À remplacer : le problème que le projet résout."]
+role = ["À remplacer : ce que vous avez fait, précisément."]
+choix = [
+  "Choix 1, à remplacer : une décision technique et sa raison.",
+  "Choix 2, à remplacer : une décision technique et sa raison.",
+  "Choix 3, à remplacer : une décision technique et sa raison.",
+  "Choix 4, à remplacer : une décision technique et sa raison.",
+  "Choix 5, à remplacer : une décision technique et sa raison.",
+]
+resultat = [
+  "Résultat 1, à remplacer : un fait mesuré.",
+  "Résultat 2, à remplacer : un fait mesuré.",
+  "Résultat 3, à remplacer : un fait mesuré.",
+  "Résultat 4, à remplacer : un fait mesuré.",
+]
+liens = [
+  {nom = "Lien 1, à remplacer", url = "https://votre-projet.exemple"},
+  {nom = "Lien 2, à remplacer", url = "https://votre-projet.exemple"},
+]
+
+[[projet.images]]
+f = "ecran-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "ecran-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "ecran-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "ecran-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "ecran-05"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "ecran-06"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet]]
+id = "projet-deux"
+nom = "Projet 2, à remplacer"
+section = "dev"
+phrase = "À remplacer : le projet en une phrase."
+ouvrir = "Ouvrir le projet"
+url = "https://votre-projet.exemple"
+probleme = ["À remplacer : le problème que le projet résout."]
+role = ["À remplacer : ce que vous avez fait, précisément."]
+choix = [
+  "Choix 1, à remplacer : une décision technique et sa raison.",
+  "Choix 2, à remplacer : une décision technique et sa raison.",
+  "Choix 3, à remplacer : une décision technique et sa raison.",
+  "Choix 4, à remplacer : une décision technique et sa raison.",
+]
+resultat = ["Résultat 1, à remplacer : un fait mesuré."]
+mention = "À remplacer : une mention ou une précision, si nécessaire."
+liens = [
+  {nom = "Lien 1, à remplacer", url = "https://votre-projet.exemple"},
+  {nom = "Lien 2, à remplacer", url = "https://votre-projet.exemple"},
+]
+
+[[projet.images]]
+f = "ecran-07"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "projet-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "projet-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "film-affiche"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "projet-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[projet.images]]
+f = "projet-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."

@@ -1,0 +1,26 @@
+# Les photos de l'album, en mosaïque : la première occupe quatre cases.
+
+[[photo]]
+image = "parcours-photo"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+ligne = "À remplacer : la légende de la photo."
+
+[[photo]]
+image = "album-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+ligne = "À remplacer : la légende de la photo."
+
+[[photo]]
+image = "album-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+ligne = "À remplacer : la légende de la photo."
+
+[[photo]]
+image = "album-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+ligne = "À remplacer : la légende de la photo."
+
+[[photo]]
+image = "album-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+ligne = "À remplacer : la légende de la photo."

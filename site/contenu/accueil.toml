@@ -1,0 +1,786 @@
+# Tous les textes de la page d'accueil, section par section, dans l'ordre de la page.
+# Chaque texte qui contient « À remplacer » est une consigne : écrivez le vôtre à la place.
+# **mot** met un mot en valeur.
+# Un élément qui porte  attente = "..."  s'affiche en aperçu mais ne part pas en ligne.
+# Un nom d'image (f, image, ecran, photo...) désigne un fichier de site/medias/ : voir le README, « Vos images ».
+#
+# Ce modèle s'adapte à votre profil :
+# - retirer une section : ôtez son nom de la ligne  sections  du bloc [site] ; les menus suivent tout seuls ;
+# - renommer une section : changez son  sur_titre , c'est aussi son nom dans les menus ;
+# - les listes ([[...]]) acceptent le nombre d'éléments que vous voulez : copiez un bloc pour en ajouter un,
+#   supprimez-le pour en retirer un.
+
+# ---------------------------------------------------------------- Identité et liens (repris sur toutes les pages)
+# nom : le nom affiché partout. nom_complet : le nom complet, en bas de page. signature : le grand mot du pied de page.
+# domaine : l'adresse du site, sans barre finale, quelle que soit son extension (.com, .fr, .dev, .io...).
+#   Sans domaine à vous, mettez l'adresse donnée par l'hébergeur (https://mon-portfolio.pages.dev).
+# pied : la ligne sous votre nom, en bas de page. lien : d'autres liens (votre entreprise, un autre site), facultatif.
+# sections : les sections de la page d'accueil, dans l'ordre d'affichage. Retirez un nom pour retirer la section.
+#   Seules hero et contact sont obligatoires.
+[site]
+nom = "Prénom Nom"
+nom_complet = "Prénom Deuxième-Prénom Nom"
+signature = "NOM"
+domaine = "https://votre-domaine.exemple"
+titre = "Prénom Nom, métier à remplacer, spécialité à remplacer"
+description = "À remplacer : une ou deux phrases qui vous présentent. C'est le texte que Google affiche sous votre nom."
+courriel = "vous@votre-domaine.exemple"
+ville = "Ville à remplacer, Pays"
+linkedin = "https://www.linkedin.com/in/votre-profil"
+github = "https://github.com/votre-compte"
+pied = "À remplacer : vos rôles en une ligne."
+lien = [{nom = "votre-entreprise.exemple", url = "https://votre-entreprise.exemple"}]
+sections = [
+  "hero",
+  "preuves",
+  "stories",
+  "manifeste",
+  "profil",
+  "produit",
+  "ia",
+  "projets",
+  "uiux",
+  "graphisme",
+  "parcours",
+  "documents",
+  "loisirs",
+  "album",
+  "contact",
+]
+
+# ---------------------------------------------------------------- Haut de page
+# roles : trois rôles, lus comme une seule ligne. ecran : la capture affichée dans le téléphone.
+[hero]
+pastille = "À remplacer : votre disponibilité"
+titre = "Prénom Nom."
+roles = ["Votre métier", "Votre spécialité", "Votre rôle"]
+accroche = "À remplacer : une phrase qui dit ce que vous construisez."
+texte = "À remplacer : deux phrases sur votre parcours. Entourez **les mots importants** de deux étoiles pour les mettre en valeur."
+faits = ["Fait marquant 1, à remplacer", "Fait marquant 2, à remplacer", "Fait marquant 3, à remplacer"]
+ecran = "ecran-01"
+ecran_alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+# ---------------------------------------------------------------- Bandeau de chiffres (de deux à cinq)
+[[preuve]]
+valeur = "00"
+legende = "à remplacer : ce que mesure ce chiffre"
+
+[[preuve]]
+valeur = "00"
+legende = "à remplacer : ce que mesure ce chiffre"
+
+[[preuve]]
+valeur = "00"
+legende = "à remplacer : ce que mesure ce chiffre"
+
+[[preuve]]
+valeur = "00"
+legende = "à remplacer : ce que mesure ce chiffre"
+
+# ---------------------------------------------------------------- Manifeste (le texte s'allume mot à mot)
+[manifeste]
+texte = "À remplacer : votre manifeste. Trois ou quatre phrases courtes qui disent ce que vous faites et pourquoi. Elles s'allument mot à mot quand la page défile."
+
+# ---------------------------------------------------------------- Profil : votre histoire et vos dimensions (de deux à quatre)
+# ancre : la section vers laquelle mène le lien (projets, ia, produit, uiux, graphisme...).
+[profil]
+sur_titre = "Profil"
+titre = "À remplacer : le titre de votre profil."
+histoire = [
+  "À remplacer : paragraphe 1 de votre histoire. Deux phrases, à la première personne.",
+  "À remplacer : paragraphe 2 de votre histoire. Deux phrases, à la première personne.",
+  "À remplacer : paragraphe 3 de votre histoire. Deux phrases, à la première personne.",
+]
+fil = "À remplacer : la phrase qui relie vos dimensions."
+fil_lien = "Voir le produit"
+
+[[profil.dimension]]
+numero = "01"
+nom = "Dimension 1, à remplacer"
+phrase = "À remplacer : ce que vous faites dans cette dimension, en une phrase."
+preuves = [
+  "Preuve 1, à remplacer : un fait vérifiable",
+  "Preuve 2, à remplacer : un fait vérifiable",
+  "Preuve 3, à remplacer : un fait vérifiable",
+]
+outils = "À remplacer : vos outils, séparés par des virgules"
+lien = "Voir les projets"
+ancre = "projets"
+
+[[profil.dimension]]
+numero = "02"
+nom = "Dimension 2, à remplacer"
+phrase = "À remplacer : ce que vous faites dans cette dimension, en une phrase."
+preuves = [
+  "Preuve 1, à remplacer : un fait vérifiable",
+  "Preuve 2, à remplacer : un fait vérifiable",
+  "Preuve 3, à remplacer : un fait vérifiable",
+]
+outils = "À remplacer : vos outils, séparés par des virgules"
+lien = "Voir l'IA et la data"
+ancre = "ia"
+
+[[profil.dimension]]
+numero = "03"
+nom = "Dimension 3, à remplacer"
+phrase = "À remplacer : ce que vous faites dans cette dimension, en une phrase."
+preuves = [
+  "Preuve 1, à remplacer : un fait vérifiable",
+  "Preuve 2, à remplacer : un fait vérifiable",
+  "Preuve 3, à remplacer : un fait vérifiable",
+]
+outils = "À remplacer : vos outils, séparés par des virgules"
+lien = "Voir le produit"
+ancre = "produit"
+
+# ---------------------------------------------------------------- Produit ou projet phare
+# menu : son nom dans les menus. fiche : l'identifiant de son étude de cas (voir projets.toml).
+# eventail : les trois captures de l'éventail de téléphones. play : l'adresse Google Play (supprimez la ligne s'il n'y en a pas).
+# url, url_nom : le site du produit (supprimez les deux lignes s'il n'y en a pas).
+# Pas de produit à vous ? Présentez ici votre projet le plus abouti, ou retirez « produit » de la ligne sections.
+[produit]
+menu = "Mon produit"
+sur_titre = "Mon produit"
+titre = "À remplacer : le nom de votre produit, et ce qu'il fait."
+texte = "À remplacer : deux phrases sur votre produit ou votre projet phare. Ce qu'il fait, pour qui, et **votre rôle**."
+appel_titre = "À remplacer : où en est le produit."
+appel_texte = "À remplacer : une phrase qui invite à l'essayer."
+fiche = "projet-un"
+eventail = ["ecran-05", "ecran-04", "ecran-01"]
+play = "https://play.google.com/store/apps/details?id=votre-application"
+url = "https://votre-entreprise.exemple"
+url_nom = "votre-entreprise.exemple"
+
+[[produit.ecran]]
+f = "ecran-01"
+legende = "Écran 1, à remplacer"
+
+[[produit.ecran]]
+f = "ecran-02"
+legende = "Écran 2, à remplacer"
+
+[[produit.ecran]]
+f = "ecran-03"
+legende = "Écran 3, à remplacer"
+
+[[produit.ecran]]
+f = "ecran-04"
+legende = "Écran 4, à remplacer"
+
+[[produit.ecran]]
+f = "ecran-05"
+legende = "Écran 5, à remplacer"
+
+[[produit.ecran]]
+f = "ecran-06"
+legende = "Écran 6, à remplacer"
+
+[[produit.temps]]
+etiquette = "01 Dimension à remplacer"
+nom = "Temps fort 1, à remplacer"
+texte = "À remplacer : ce que ce temps fort montre de vous, en deux phrases."
+
+[[produit.temps]]
+etiquette = "02 Dimension à remplacer"
+nom = "Temps fort 2, à remplacer"
+texte = "À remplacer : ce que ce temps fort montre de vous, en deux phrases."
+
+[[produit.temps]]
+etiquette = "03 Dimension à remplacer"
+nom = "Temps fort 3, à remplacer"
+texte = "À remplacer : ce que ce temps fort montre de vous, en deux phrases."
+
+# ---------------------------------------------------------------- Savoir-faire : des cartes, puis un zoom sur une réalisation
+# sur_titre : donnez à la section le nom de votre domaine (« Développement web », « Marketing », « Recherche »...).
+# icone : un nom du fichier site/gabarits/icones.html, sans le « i- » (memory, layers, pulse, globe, mic, spark, code...).
+[ia]
+sur_titre = "IA et data"
+titre = "À remplacer : le titre de cette section."
+texte = "À remplacer : deux phrases qui présentent cette section."
+
+[[ia.carte]]
+icone = "memory"
+titre = "Savoir-faire 1, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+[[ia.carte]]
+icone = "layers"
+titre = "Savoir-faire 2, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+[[ia.carte]]
+icone = "pulse"
+titre = "Savoir-faire 3, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+[[ia.carte]]
+icone = "globe"
+titre = "Savoir-faire 4, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+[[ia.carte]]
+icone = "mic"
+titre = "Savoir-faire 5, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+[[ia.carte]]
+icone = "spark"
+titre = "Savoir-faire 6, à remplacer"
+texte = "À remplacer : ce que vous savez faire, avec un fait ou un chiffre à l'appui."
+
+# Le zoom, facultatif (supprimez tout le bloc [ia.veille] et ses étapes pour le retirer) :
+# à gauche un message d'exemple, à droite un entonnoir en quelques étapes.
+# part : la longueur de la barre de l'étape, de 0 à 100.
+[ia.veille]
+sur_titre = "Zoom, à remplacer"
+titre = "À remplacer : une réalisation que vous voulez détailler."
+texte = "À remplacer : deux ou trois phrases qui expliquent ce que fait cette réalisation et comment."
+message_titre = "MESSAGE À REMPLACER"
+message_heure = "20:00"
+message_chiffres = ["00 éléments, à remplacer", "00 éléments, à remplacer", "00 éléments, à remplacer"]
+message_suite = "La suite du message, à remplacer"
+message_legende = "À remplacer : la légende de ce message d'exemple."
+message_canal = "Canal à remplacer"
+
+[[ia.veille.etape]]
+nom = "Étape 1"
+valeur = "valeur à remplacer"
+texte = "À remplacer : ce qui se passe à cette étape."
+part = 100
+
+[[ia.veille.etape]]
+nom = "Étape 2"
+valeur = "valeur à remplacer"
+texte = "À remplacer : ce qui se passe à cette étape."
+part = 48
+
+[[ia.veille.etape]]
+nom = "Étape 3"
+valeur = "valeur à remplacer"
+texte = "À remplacer : ce qui se passe à cette étape."
+part = 22
+
+[[ia.veille.etape]]
+nom = "Étape 4"
+valeur = "valeur à remplacer"
+texte = "À remplacer : ce qui se passe à cette étape."
+part = 6
+
+# ---------------------------------------------------------------- Projets
+[dev]
+sur_titre = "Projets"
+titre = "À remplacer : le titre de cette section."
+texte = "À remplacer : deux phrases qui présentent cette section."
+
+# Le projet en vedette, facultatif (supprimez le bloc [dev.vedette] et ses faits pour le retirer). film : un fichier de site/videos/ (sans .mp4). affiche : l'image montrée avant le film.
+# story : le nom de la story que le film ouvre (voir stories.toml). bouton2, url2 : un second bouton, facultatif.
+[dev.vedette]
+id = "vedette"
+sur_titre = "Projet en vedette, à remplacer"
+titre = "Projet à remplacer"
+phrase = "À remplacer : le slogan du projet."
+texte = "À remplacer : trois phrases qui décrivent le projet. Ce qu'il fait, comment, et ce qui le rend différent."
+role = "À remplacer : le cadre du projet et votre rôle."
+ouvrir = "Ouvrir le projet"
+url = "https://votre-projet.exemple"
+adresse = "votre-projet.exemple"
+bouton2 = "Deuxième bouton, à remplacer"
+url2 = "https://votre-projet.exemple/demo"
+fiche = "projet-deux"
+film = "film-exemple"
+affiche = "film-affiche"
+film_titre = "Le film du projet, à remplacer"
+story = "Projet"
+ecran = "ecran-07"
+ecran_alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+mention = "À remplacer : une mention ou une précision, si nécessaire."
+
+[[dev.vedette.fait]]
+valeur = "00"
+legende = "à remplacer"
+
+[[dev.vedette.fait]]
+valeur = "00"
+legende = "à remplacer"
+
+[[dev.vedette.fait]]
+valeur = "00"
+legende = "à remplacer"
+
+[[dev.vedette.fait]]
+valeur = "00"
+legende = "à remplacer"
+
+# Les autres projets, autant que vous voulez. fiche : l'identifiant d'une étude de cas, s'il y en a une. liens : facultatif.
+[[dev.projet]]
+annee = "2026"
+icone = "layers"
+titre = "Projet 1, à remplacer"
+texte = "À remplacer : le problème, votre rôle et le résultat, en deux ou trois phrases."
+fiche = "projet-un"
+
+[[dev.projet]]
+annee = "2026"
+icone = "folder"
+titre = "Projet 2, à remplacer"
+texte = "À remplacer : le problème, votre rôle et le résultat, en deux ou trois phrases."
+
+[[dev.projet]]
+annee = "2026"
+icone = "doc"
+titre = "Projet 3, à remplacer"
+texte = "À remplacer : le problème, votre rôle et le résultat, en deux ou trois phrases."
+liens = [
+  {nom = "Lien 1, à remplacer", url = "https://votre-projet.exemple"},
+  {nom = "Lien 2, à remplacer", url = "https://votre-projet.exemple"},
+]
+
+[[dev.projet]]
+annee = "2026"
+icone = "trend"
+titre = "Projet 4, à remplacer"
+texte = "À remplacer : le problème, votre rôle et le résultat, en deux ou trois phrases."
+attente = "exemple d'élément en attente : il s'affiche en aperçu, il ne part pas en ligne"
+
+# ---------------------------------------------------------------- Design UI/UX
+# Quatre blocs, tous facultatifs : supprimez les lignes d'un bloc pour le retirer.
+# planche : la grande planche du haut. maquette : les planches détaillées (avec planches_titre, planches_texte).
+# variante : une rangée de captures nommées (variantes_titre, variantes_texte). detail_ecran : un détail commenté.
+# ecran : la rangée de captures du bas (ecrans_titre, ecrans_texte).
+# Pas de design d'interface dans votre métier ? Retirez « uiux » de la ligne sections du bloc [site].
+[uiux]
+sur_titre = "Design UI/UX"
+titre = "À remplacer : le titre de cette section."
+texte = "À remplacer : deux phrases qui présentent cette section."
+planche = "maquette-01"
+planche_alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+planche_legende = "À remplacer : la légende de cette planche."
+variantes_titre = "À remplacer : le titre de ce bloc."
+variantes_texte = "À remplacer : une ou deux phrases sur ce bloc."
+detail_titre = "À remplacer : le titre de ce bloc."
+detail_texte = "À remplacer : une ou deux phrases sur ce bloc."
+detail_ecran = "ecran-04"
+detail_alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+planches_titre = "À remplacer : le titre de ce bloc."
+planches_texte = "À remplacer : une ou deux phrases sur ce bloc."
+ecrans_titre = "À remplacer : le titre de ce bloc."
+ecrans_texte = "À remplacer : une ou deux phrases sur ce bloc."
+
+[[uiux.maquette]]
+f = "maquette-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[uiux.maquette]]
+f = "maquette-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[uiux.maquette]]
+f = "maquette-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[uiux.ecran]]
+f = "ecran-08"
+legende = "Écran 1, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-09"
+legende = "Écran 2, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-10"
+legende = "Écran 3, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-03"
+legende = "Écran 4, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-11"
+legende = "Écran 5, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-12"
+legende = "Écran 6, à remplacer"
+
+[[uiux.ecran]]
+f = "ecran-06"
+legende = "Écran 7, à remplacer"
+
+[[uiux.variante]]
+f = "variante-01"
+nom = "Variante 1"
+caractere = "à remplacer"
+
+[[uiux.variante]]
+f = "variante-02"
+nom = "Variante 2"
+caractere = "à remplacer"
+
+[[uiux.variante]]
+f = "ecran-05"
+nom = "Variante 3"
+caractere = "à remplacer"
+
+[[uiux.variante]]
+f = "variante-03"
+nom = "Variante 4"
+caractere = "à remplacer"
+
+[[uiux.variante]]
+f = "variante-04"
+nom = "Variante 5"
+caractere = "à remplacer"
+
+# ---------------------------------------------------------------- Design graphique
+# Une série par client ou par thème, autant que vous voulez. colonnes : le nombre de colonnes de son mur d'images.
+# Cette section convient à toute galerie (photos, réalisations, publications). Sinon, retirez « graphisme » des sections.
+[graphisme]
+sur_titre = "Design graphique"
+titre = "À remplacer : le titre de cette section."
+texte = "À remplacer : deux phrases qui présentent cette section."
+
+[[graphisme.serie]]
+titre = "Série 1, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 3
+
+[[graphisme.serie.images]]
+f = "serie1-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-05"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-06"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-07"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-08"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie1-09"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 2, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 2
+
+[[graphisme.serie.images]]
+f = "serie2-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie2-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie2-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie2-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie2-05"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie2-06"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 3, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 2
+
+[[graphisme.serie.images]]
+f = "serie3-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie3-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie3-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie3-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 4, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 3
+
+[[graphisme.serie.images]]
+f = "serie4-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie4-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie4-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie4-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 5, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 2
+
+[[graphisme.serie.images]]
+f = "serie5-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie5-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 6, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 2
+
+[[graphisme.serie.images]]
+f = "serie6-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie6-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie]]
+titre = "Série 7, à remplacer"
+genre = "Genre à remplacer"
+texte = "À remplacer : le client, la commande et ce que vous avez fait."
+colonnes = 3
+
+[[graphisme.serie.images]]
+f = "serie7-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie7-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie7-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie7-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie7-05"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[graphisme.serie.images]]
+f = "serie7-06"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+# ---------------------------------------------------------------- Loisirs
+[atelier]
+sur_titre = "Loisirs"
+titre = "À remplacer : le titre de cette section."
+texte = "À remplacer : deux phrases qui présentent cette section."
+
+[[atelier.note]]
+f = "loisir-01"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[atelier.note]]
+f = "loisir-02"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[atelier.note]]
+f = "loisir-03"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[atelier.note]]
+f = "loisir-04"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[atelier.ligne]]
+nom = "Loisir 1"
+texte = "À remplacer : ce que vous faites, en une phrase."
+
+[[atelier.ligne]]
+nom = "Loisir 2"
+texte = "À remplacer : ce que vous faites, en une phrase."
+
+[[atelier.ligne]]
+nom = "Loisir 3"
+texte = "À remplacer : ce que vous faites, en une phrase."
+
+# ---------------------------------------------------------------- Parcours : diplômes et certifications
+# menu, menu_court : le nom de la section dans les menus. etape : autant de lignes que vous voulez. document : facultatif.
+[parcours]
+menu = "Diplômes et certifications"
+menu_court = "Diplômes"
+sur_titre = "Parcours"
+titre = "À remplacer : le titre de cette section."
+role = "À remplacer : vos écoles, en quelques mots"
+photo = "parcours-photo"
+photo_alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+photo_legende = "À remplacer : la légende de la photo."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 1, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 2, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 3, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 4, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 5, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 6, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.etape]]
+date = "Année"
+titre = "Diplôme ou certification 7, à remplacer"
+detail = "À remplacer : l'école, la mention, le détail."
+
+[[parcours.document]]
+f = "diplome-01"
+titre = "Document 1, à remplacer"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[parcours.document]]
+f = "diplome-02"
+titre = "Document 2, à remplacer"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[parcours.document]]
+f = "diplome-03"
+titre = "Document 3, à remplacer"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[parcours.document]]
+f = "diplome-04"
+titre = "Document 4, à remplacer"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+# ---------------------------------------------------------------- Documents
+# f : l'image d'aperçu. fichier : le PDF, rangé dans site/documents/.
+[documents]
+sur_titre = "Documents"
+titre = "À remplacer : le titre de vos documents."
+texte = "À remplacer : une phrase sur ces documents."
+
+[[documents.fichier]]
+titre = "À remplacer : le titre de cette section."
+f = "cv-fr"
+fichier = "cv-fr.pdf"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+[[documents.fichier]]
+titre = "À remplacer : le titre de cette section."
+f = "cv-en"
+fichier = "cv-en.pdf"
+alt = "À remplacer : décrivez cette image pour les personnes qui ne la voient pas."
+
+# ---------------------------------------------------------------- Album (les photos sont dans carnet.toml)
+[carnet]
+sur_titre = "Album"
+titre = "À remplacer : le titre de votre album."
+texte = "À remplacer : une phrase sur ces photos."
+
+# ---------------------------------------------------------------- Contact
+[contact]
+sur_titre = "Contact"
+titre = "À remplacer : ce que vous cherchez."
+texte = "À remplacer : deux phrases pour donner envie de vous écrire."
+
+# ---------------------------------------------------------------- Page « CV en 60 secondes » (adresse /cv/)
+# pdf_fr, pdf_en : les deux CV de site/documents/. etude : l'identifiant de l'étude de cas citée sous les preuves.
+[cv]
+titre = "À remplacer : le titre de cette section."
+qui = "Prénom Nom, à remplacer : qui vous êtes, en une phrase."
+recherche = "À remplacer : ce que vous cherchez, avec les dates."
+preuves = [
+  "Preuve 1, à remplacer : un fait vérifiable, à la première personne.",
+  "Preuve 2, à remplacer : un fait vérifiable, à la première personne.",
+  "Preuve 3, à remplacer : un fait vérifiable, à la première personne.",
+]
+formation = [
+  "Formation 1, à remplacer : école, diplôme, dates.",
+  "Formation 2, à remplacer : école, diplôme, dates.",
+]
+langues = "À remplacer : vos langues et votre niveau."
+pdf_fr = "cv-fr.pdf"
+pdf_en = "cv-en.pdf"
+etude = "projet-un"
+
+[[cv.competence]]
+nom = "Domaine 1"
+outils = "à remplacer : vos outils"
+
+[[cv.competence]]
+nom = "Domaine 2"
+outils = "à remplacer : vos outils"
+
+[[cv.competence]]
+nom = "Domaine 3"
+outils = "à remplacer : vos outils"
+
+[[cv.competence]]
+nom = "Domaine 4"
+outils = "à remplacer : vos outils"
+
+[[cv.competence]]
+nom = "Domaine 5"
+outils = "à remplacer : vos outils"
